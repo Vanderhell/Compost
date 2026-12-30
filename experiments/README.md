@@ -1,11 +1,9 @@
 # Captured experiments
 
-These directories contain captured research and experimental runs. They are
-intentionally versioned and are not source-code build artifacts. A run can
-include world state, telemetry, reference input, prepared FOOD, organism state,
-or other reproducibility data. Directory names preserve the historical
-iteration or diagnostic label; they do not by themselves establish a scientific
-conclusion.
+This index records historical captured research runs. The captured files have
+been removed from the current source tree to avoid distributing experimental
+binary inputs and generated data. The labels below describe the historical
+runs; they do not by themselves establish a scientific conclusion.
 
 ## 1m runs
 

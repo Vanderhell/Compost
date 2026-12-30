@@ -106,7 +106,7 @@ native/                     C17 deterministic core and CTest suite
 tests/                      test suite and fixtures
 tools/                      experiment and diagnostic scripts
 examples/                   small usage example
-experiments/                captured, versioned research runs
+experiments/                historical experiment index
 docs/native/                migration boundary, determinism, and audit reports
 ```
 
@@ -147,10 +147,9 @@ experiments.
 
 ## Experiments
 
-Captured 1m runs live under [`experiments/1m`](experiments/1m). They are
-intentional reproducibility artifacts, not build output. See
-[`experiments/README.md`](experiments/README.md) for the historical labels and
-available context.
+The captured 1m runs have been removed from the current source tree. Historical
+labels and context are retained in [`experiments/README.md`](experiments/README.md).
+The simulator and source fixtures remain unchanged.
 
 ## Tests
 
